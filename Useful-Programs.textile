@@ -1,0 +1,14 @@
+* "Notepad++":https://notepad-plus-plus.org/
+    Notepad++ has presets for many programming languages (includes HTML and CSS) and has AUTO-COMPLETE!!!
+
+* Notepad
+    Comes included with all versions of Windows
+
+
+**Programs __NOT__ to use**
+
+* Microsoft Office
+    Makes text have formatting, and thus be unreadable
+
+*LibreOffice
+    Unless using built-in Writer feature that allows HTML (which is useful), same as above
