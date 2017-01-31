@@ -10,5 +10,5 @@
 * Microsoft Office
     Makes text have formatting, and thus be unreadable
 
-*LibreOffice
+* LibreOffice
     Unless using built-in Writer feature that allows HTML (which is useful), same as above
